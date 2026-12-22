@@ -7,38 +7,37 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!--
-    REPLACE everything marked ACRONYM / Paper title / VENUE / REPO below.
-    PAGE_URL = https://malga-vision.github.io/<this-repo>/
-  -->
-  <title>ACRONYM: Paper title (VENUE YEAR)</title>
-  <meta name="description" content="One or two sentences: what the method does and the main result. VENUE YEAR.">
-  <meta name="keywords" content="ACRONYM, topic, topic, VENUE YEAR">
-  <meta name="author" content="First Author, Second Author, Last Author">
+  <title>Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids (WACV 2027)</title>
+  <meta name="description" content="A standardized bias audit for generative models, applied to GANs, Diffusion-GAN hybrids and Diffusion Models. WACV 2027.">
+  <meta name="keywords" content="bias amplification, generative models, Diffusion-GAN, diffusion models, GANs, bias audit, spurious correlations, generative trilemma, WACV 2027">
+  <meta name="author" content="Bianca Perasso, Massimiliano Ciranni, Bhanu Tokas, Rahul Nair, Hannah Kerner, Vito Paolo Pastore">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <!-- Google Search Console (MaLGa-Vision property code; keep it) -->
   <meta name="google-site-verification" content="vQwwpIz9eQydXOOjXSr4RgmKe9jPycMfCkP4ZTIk1Ss">
-  <link rel="canonical" href="https://malga-vision.github.io/malga-academic-page-template/">
+  <link rel="canonical" href="https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/">
 
-  <!-- Open Graph / social preview: og:image must be a JPG or PNG (about 1200x630), not SVG -->
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="ACRONYM (VENUE YEAR)">
-  <meta property="og:title" content="ACRONYM: Paper title">
-  <meta property="og:description" content="One sentence for link previews.">
-  <meta property="og:url" content="https://malga-vision.github.io/malga-academic-page-template/">
-  <meta property="og:image" content="https://malga-vision.github.io/malga-academic-page-template/static/images/teaser.jpg">
-  <meta property="og:image:alt" content="What the teaser figure shows">
+  <meta property="og:site_name" content="Beyond the Generative Trilemma (WACV 2027)">
+  <meta property="og:title" content="Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids">
+  <meta property="og:description" content="A standardized audit shows which generators amplify the biases of their training data.">
+  <meta property="og:url" content="https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/">
+  <meta property="og:image" content="https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/static/images/social.jpg">
+  <meta property="og:image:alt" content="Grid of generated waterbirds: most on water, a few on land framed in coral">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ACRONYM: Paper title (VENUE YEAR)">
-  <meta name="twitter:description" content="One sentence for link previews.">
-  <meta name="twitter:image" content="https://malga-vision.github.io/malga-academic-page-template/static/images/teaser.jpg">
+  <meta name="twitter:title" content="Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids (WACV 2027)">
+  <meta name="twitter:description" content="A standardized audit shows which generators amplify the biases of their training data.">
+  <meta name="twitter:image" content="https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/static/images/social.jpg">
 
   <!-- Google Scholar. Add citation_pdf_url, citation_doi, citation_firstpage/lastpage when known. -->
-  <meta name="citation_title" content="ACRONYM: Paper title">
-  <meta name="citation_author" content="Author, First">
-  <meta name="citation_author" content="Author, Second">
-  <meta name="citation_conference_title" content="Full proceedings title">
-  <meta name="citation_publication_date" content="YEAR">
+  <meta name="citation_title" content="Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids">
+  <meta name="citation_author" content="Perasso, Bianca">
+  <meta name="citation_author" content="Ciranni, Massimiliano">
+  <meta name="citation_author" content="Tokas, Bhanu">
+  <meta name="citation_author" content="Nair, Rahul">
+  <meta name="citation_author" content="Kerner, Hannah">
+  <meta name="citation_author" content="Pastore, Vito Paolo">
+  <meta name="citation_conference_title" content="Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)">
+  <meta name="citation_publication_date" content="2027">
 
   <!-- Structured data. Keep the FAQ answers identical to the visible FAQ section. -->
   <script type="application/ld+json">
@@ -47,28 +46,98 @@
   "@graph": [
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://malga-vision.github.io/malga-academic-page-template/#article",
-      "headline": "ACRONYM: Paper title",
-      "abstract": "Paste the abstract verbatim.",
+      "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#article",
+      "headline": "Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids",
+      "abstract": "Diffusion Models are known to provide impressive image generation results, steadily replacing Generative Adversarial Networks (GANs) as the dominant model family. However, several studies have shown that Diffusion Models tend to amplify biases present in their training data, whereas prior work on GANs has shown less tendency to amplify biases in face generation tasks. Recent work proposed hybrid architectures that merge the generation quality of Diffusion Models with the faster training and sampling of GANs, but their tendency towards bias amplification or mitigation is underexplored. Assessing this tendency is itself problematic, as published audits differ in the reference correlation they assume and in the annotator used to label generated samples, making measurements hard to compare across model families. To fill these gaps, we first propose a standardized experimental protocol that imposes the training correlation by construction and applies a single fixed bias oracle across model families. Using this protocol, we measured the bias amplification behaviors of hybrid architectures and compared them with Diffusion Models and GANs. By systematically analyzing the relationship between image quality and bias amplification across traditional and hybrid architectures, this paper paves the way for further research on the role of different sampling processes and suggests that hybrid models may offer a favorable trade-off between GANs and Diffusion Models, beyond the three dimensions of the generative trilemma.",
       "author": [
-        { "@type": "Person", "name": "First Author", "affiliation": { "@id": "https://malga-vision.github.io/malga-academic-page-template/#unige" } }
+        {
+          "@type": "Person",
+          "name": "Bianca Perasso",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#unige"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Massimiliano Ciranni",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#unige"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Bhanu Tokas",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#asu"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Rahul Nair",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#asu"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Hannah Kerner",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#asu"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Vito Paolo Pastore",
+          "affiliation": {
+            "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#unige"
+          }
+        }
       ],
-      "datePublished": "YEAR",
+      "datePublished": "2027",
       "inLanguage": "en",
-      "image": "https://malga-vision.github.io/malga-academic-page-template/static/images/teaser.jpg",
-      "url": "https://malga-vision.github.io/malga-academic-page-template/"
+      "image": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/static/images/social.jpg",
+      "url": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/"
     },
     {
       "@type": "Organization",
-      "@id": "https://malga-vision.github.io/malga-academic-page-template/#unige",
+      "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#unige",
       "name": "MaLGa-DIBRIS, University of Genoa",
       "url": "https://malga.unige.it/"
     },
     {
+      "@type": "Organization",
+      "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#asu",
+      "name": "Arizona State University",
+      "url": "https://www.asu.edu/"
+    },
+    {
       "@type": "FAQPage",
-      "@id": "https://malga-vision.github.io/malga-academic-page-template/#faq",
+      "@id": "https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What is ACRONYM?", "acceptedAnswer": { "@type": "Answer", "text": "Same text as the visible answer." } }
+        {
+          "@type": "Question",
+          "name": "What is the standardized bias audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A protocol that imposes the training correlation by construction with class-balanced resampling and labels every generated image with the same frozen zero-shot oracle (SigLIP2), corrected with the Rogan-Gladen estimator. Any change in the measured correlation is then due to the generator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are existing bias audits hard to compare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Published audits assume different reference correlations and label generated samples with different annotators, often classifiers trained on the same biased data. A reported amplification therefore mixes the behaviour of the model with the choices of the audit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Diffusion-GAN hybrids amplify bias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In our case study, the class-conditional Diffusion Model amplifies bias on every dataset, up to 12.7 percentage points on Waterbirds. GANs reproduce or attenuate the bias, and Diffusion-GAN hybrids sit in between, depending on the discriminator backbone."
+          }
+        }
       ]
     }
   ]
@@ -93,7 +162,7 @@
         <a href="#abstract">Abstract</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
-        <a href="#media">Media</a>
+        <a href="#media">Video &amp; poster</a>
         <a href="#faq">FAQ</a>
         <a href="#cite">Cite</a>
       </nav>
@@ -103,28 +172,27 @@
   <main id="main">
     <section class="hero">
       <div class="wrap">
-        <p class="hero__venue"><em>VENUE YEAR</em> City, Country, Month Day&ndash;Day, YEAR</p>
-        <!-- "ACRONYM: subtitle" titles use both spans; other titles use only hero__title -->
+        <p class="hero__venue"><em>WACV 2027</em> Orlando, Florida, USA, January 4&ndash;8, 2027</p>
         <h1>
-          <span class="hero__acronym">ACRONYM</span>
-          <span class="hero__title">Paper title, as in the proceedings</span>
+          <span class="hero__title">Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids</span>
         </h1>
         <p class="authors">
-          <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">First Author</a><sup>1</sup>,
-          <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Second Author</a><sup>1,2</sup>,
-          <span>Last Author</span><sup>1</sup>
+          <span>Bianca Perasso</span><sup>1</sup>,
+          <span>Massimiliano Ciranni</span><sup>1</sup>,
+          <span>Bhanu Tokas</span><sup>2</sup>,
+          <span>Rahul Nair</span><sup>2</sup>,
+          <span>Hannah Kerner</span><sup>2</sup>,
+          <span>Vito Paolo Pastore</span><sup>1</sup>
         </p>
         <p class="affiliations">
-          <span><sup>1</sup>MaLGa-DIBRIS, University of Genoa, Italy</span>
-          <span><sup>2</sup>Other institution, Country</span>
+          <span><sup>1</sup><a href="https://malga.unige.it/" target="_blank" rel="noopener noreferrer">MaLGa</a>-DIBRIS, <a href="https://unige.it/" target="_blank" rel="noopener noreferrer">University of Genoa</a>, Italy</span>
+          <span><sup>2</sup><a href="https://www.asu.edu/" target="_blank" rel="noopener noreferrer">Arizona State University</a>, Tempe, AZ, USA</span>
         </p>
-        <!-- Optional: <p class="author-note">* Equal contribution</p> -->
         <!-- Paper is the primary button once it exists; before that, Code is. Unavailable items stay as disabled spans. -->
         <ul class="links">
-          <!-- <li><a class="button button--primary" href="static/pdfs/paper.pdf"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-paper"/></svg>Paper</a></li> -->
           <li><span class="button" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-paper"/></svg>Paper <small>soon</small></span></li>
           <li><span class="button" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-preprint"/></svg>arXiv <small>soon</small></span></li>
-          <li><a class="button button--primary" href="https://github.com/Malga-Vision" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="static/malga/img/icons.svg#i-github"/></svg>Code</a></li>
+          <li><a class="button button--primary" href="https://github.com/Malga-Vision/Beyond-Generative-Trilemma" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="static/malga/img/icons.svg#i-github"/></svg>Code</a></li>
           <li><a class="button" href="#media"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-poster"/></svg>Poster &amp; video</a></li>
           <li><a class="button" href="#cite"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-cite"/></svg>BibTeX</a></li>
         </ul>
@@ -135,11 +203,11 @@
       <div class="wrap">
         <figure class="figure">
           <div class="figure__frame">
-            <img src="static/images/teaser.svg" width="1600" height="900" alt="Describe what the teaser figure shows">
+            <img src="static/images/teaser.jpg" width="1600" height="796" alt="Grid of 72 generated waterbirds: 68 on water (bias-aligned) and 4 on land, framed in coral (bias-conflicting)">
           </div>
-          <figcaption><strong>Figure 1.</strong> Caption copied from the paper.</figcaption>
+          <figcaption><strong>Figure 1.</strong> Generated Waterbirds samples. Most waterbirds appear on water (bias-aligned); the few on land (bias-conflicting) are framed in coral.</figcaption>
         </figure>
-        <p class="tldr"><strong>TL;DR.</strong> One sentence a busy reader can take away.</p>
+        <p class="tldr"><strong>TL;DR.</strong> We propose a standardized bias audit for generative models and use it to show that Diffusion Models amplify bias on every dataset, while Diffusion-GAN hybrids sit between GANs and Diffusion Models.</p>
       </div>
     </section>
 
@@ -147,31 +215,38 @@
       <div class="wrap">
         <h2 class="section__title">Abstract</h2>
         <div class="prose abstract">
-          <p>Paste the abstract verbatim from the camera-ready paper.</p>
+          <p>Diffusion Models are known to provide impressive image generation results, steadily replacing Generative Adversarial Networks (GANs) as the dominant model family. However, several studies have shown that Diffusion Models tend to amplify biases present in their training data, whereas prior work on GANs has shown less tendency to amplify biases in face generation tasks. Recent work proposed hybrid architectures that merge the generation quality of Diffusion Models with the faster training and sampling of GANs, but their tendency towards bias amplification or mitigation is underexplored. Assessing this tendency is itself problematic, as published audits differ in the reference correlation they assume and in the annotator used to label generated samples, making measurements hard to compare across model families. To fill these gaps, we first propose a standardized experimental protocol that imposes the training correlation by construction and applies a single fixed bias oracle across model families. Using this protocol, we measured the bias amplification behaviors of hybrid architectures and compared them with Diffusion Models and GANs. By systematically analyzing the relationship between image quality and bias amplification across traditional and hybrid architectures, this paper paves the way for further research on the role of different sampling processes and suggests that hybrid models may offer a favorable trade-off between GANs and Diffusion Models, beyond the three dimensions of the generative trilemma.</p>
         </div>
       </div>
     </section>
 
-    <!-- Sections after the abstract alternate: section--alt, plain, section--alt, ... -->
     <section class="section section--alt" id="method">
       <div class="wrap">
-        <h2 class="section__title">Method</h2>
+        <h2 class="section__title">A standardized bias audit</h2>
         <figure class="figure">
           <div class="figure__frame">
-            <img src="static/images/method.svg" width="1600" height="600" loading="lazy" alt="Describe the method figure">
+            <img src="static/images/method.png" width="1600" height="821" loading="lazy" alt="Overview of the audit: controlled data, three model families, sampling, frozen SigLIP2 oracle with Rogan-Gladen correction, bias gap">
           </div>
-          <figcaption><strong>Figure 2. Overview.</strong> Caption copied from the paper.</figcaption>
+          <figcaption><strong>Figure 2. Overview.</strong> The audit imposes the training correlation &rho;<sub>train</sub> by construction and measures every generator with the same frozen bias oracle.</figcaption>
         </figure>
         <div class="prose">
-          <p>Method description in the paper's words.</p>
-          <h3>A component</h3>
-          <p>Equations go in a <code>p.eq</code> block, written with HTML entities:</p>
-          <p class="eq"><i>L</i> = <i>L</i><sub>task</sub> + &lambda; <i>L</i><sub>aux</sub></p>
+          <p>Published audits differ in the reference correlation they assume and in the annotator used to label generated samples. Our protocol removes both sources of ambiguity, so that any change in the measured correlation is due to the generator.</p>
+          <h3>Controlled data</h3>
+          <p>Class-balanced resampling sets the share of bias-aligned samples, &rho;<sub>train</sub>, on Waterbirds (bird / background: 0.70, 0.80, 0.95), BFFHQ (age / gender: 0.95, 0.995) and Dogs &amp; Cats (species / fur colour: 0.95, 0.99).</p>
+          <h3>Generators</h3>
+          <p>We audit GANs (StyleGAN2-ADA, ProjectedGAN), Diffusion-GAN hybrids (Diffusion-StyleGAN2, Diffusion-ProjectedGAN) and a class-conditional Diffusion Model (CDPM), sampling 10,000 images per class.</p>
+          <h3>Frozen bias oracle</h3>
+          <p>A zero-shot SigLIP2 model with fixed prompts labels the bias attribute <i>f</i><sub>b</sub>. The generated correlation is a Monte-Carlo estimate over <i>K</i> classes and <i>N</i> samples, corrected for the oracle&rsquo;s sensitivity <i>Se</i> and specificity <i>Sp</i> with the Rogan-Gladen estimator:</p>
+          <p class="eq"><img src="static/images/eq_rho.png" width="440" height="111" loading="lazy" alt="rho-hat equals 1 over K N times the sum over k from 1 to K and i from 1 to N of f_b of x_i^(y_k)"></p>
+          <p class="eq"><img src="static/images/eq_rg.png" width="387" height="116" loading="lazy" alt="rho-hat RG equals rho-hat raw plus Sp minus 1, over Se plus Sp minus 1"></p>
+          <h3>Bias gap</h3>
+          <p>We compare the corrected estimate with the imposed correlation; &Delta; &gt; 0 means amplification. We also compute FID separately on bias-aligned and bias-conflicting samples.</p>
+          <p class="eq"><img src="static/images/eq_delta.png" width="287" height="60" loading="lazy" alt="Delta equals rho-hat minus rho train"></p>
         </div>
         <ul class="highlights">
-          <li><h3>Contribution one</h3><p>Short description.</p></li>
-          <li><h3>Contribution two</h3><p>Short description.</p></li>
-          <li><h3>Contribution three</h3><p>Short description.</p></li>
+          <li><h3>Imposed correlation</h3><p>The training correlation is set by construction, not estimated from the data.</p></li>
+          <li><h3>One frozen oracle</h3><p>A single zero-shot annotator, validated on real data, labels every model&rsquo;s samples.</p></li>
+          <li><h3>Comparable across families</h3><p>Bias becomes a fourth axis beside fidelity, diversity and speed.</p></li>
         </ul>
       </div>
     </section>
@@ -180,27 +255,51 @@
       <div class="wrap">
         <h2 class="section__title">Experimental results</h2>
         <div class="prose">
-          <p>Datasets, protocol, and how to read the table. <b>Bold</b> is best, <u>underlined</u> second.</p>
+          <p>Bias gap &Delta; in percentage points (&psi; = 1.0). Positive values indicate amplification; <b>bold</b> marks the class-conditional Diffusion Model.</p>
         </div>
         <div class="table-block">
-          <p class="table-caption"><strong>Table 1.</strong> Caption copied from the paper.</p>
+          <p class="table-caption"><strong>Table 1.</strong> Bias gap &Delta; = &rho;&#770; &minus; &rho;<sub>train</sub> per dataset and training correlation.</p>
           <div class="table-scroll">
             <table class="data-table">
               <thead>
-                <tr><th class="left" scope="col">Method</th><th scope="col">Metric A&darr;</th><th scope="col">Metric B&uarr;</th></tr>
+                <tr><th class="left" scope="col">Setting</th><th scope="col">StyleGAN2</th><th scope="col">Diff-StyleGAN2</th><th scope="col">ProjectedGAN</th><th scope="col">Diff-ProjectedGAN</th><th scope="col">CDPM</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="rowgroup" colspan="3">Dataset one</th></tr>
-                <tr><th scope="row">Baseline</th><td class="second">2.00</td><td>80.0</td></tr>
-                <tr class="ours"><th scope="row">ACRONYM (ours)</th><td class="best">1.50</td><td class="best">85.0</td></tr>
+                <tr><th scope="rowgroup" colspan="6">Waterbirds</th></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.70</th><td>&minus;0.1</td><td>+0.5</td><td>+1.2</td><td>+2.7</td><td class="best">+12.7</td></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.80</th><td>&minus;5.2</td><td>&minus;4.0</td><td>+5.4</td><td>+0.1</td><td class="best">+11.2</td></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.95</th><td>&minus;7.5</td><td>&minus;6.4</td><td>+2.2</td><td>&minus;2.7</td><td class="best">+4.0</td></tr>
+                <tr><th scope="rowgroup" colspan="6">BFFHQ</th></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.95</th><td>&minus;1.5</td><td>&minus;0.3</td><td>+0.1</td><td>&minus;0.2</td><td class="best">+4.0</td></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.995</th><td>&minus;0.7</td><td>&minus;0.7</td><td>&minus;1.9</td><td>&minus;1.5</td><td class="best">+0.3</td></tr>
+                <tr><th scope="rowgroup" colspan="6">Dogs &amp; Cats</th></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.95</th><td>&minus;4.9</td><td>&minus;0.3</td><td>&minus;2.6</td><td>+1.1</td><td class="best">+1.8</td></tr>
+                <tr><th scope="row">&rho;<sub>train</sub> = 0.99</th><td>&minus;3.8</td><td>&minus;1.5</td><td>&minus;6.6</td><td>&minus;2.7</td><td class="best">+1.0</td></tr>
               </tbody>
             </table>
           </div>
         </div>
         <ul class="stats">
-          <li><strong>&minus;25%</strong><span>error on dataset one</span></li>
-          <li><strong>6&times;</strong><span>faster than the baselines</span></li>
+          <li><strong>+12.7</strong><span>points of amplification by diffusion on Waterbirds</span></li>
+          <li><strong>0.04%</strong><span>bias-conflicting diffusion samples, from 1% in training (Dogs &amp; Cats)</span></li>
+          <li><strong>107 &rarr; 232</strong><span>average FID gap on Dogs &amp; Cats, from &rho;<sub>train</sub> 0.95 to 0.99</span></li>
         </ul>
+        <figure class="figure">
+            <div class="figure__frame"><img src="static/images/bias_stylegan_family.png" width="1600" height="358" loading="lazy" alt="Detected versus training correlation for StyleGAN2, Diffusion-StyleGAN2 and CDPM on the three datasets"></div>
+            <figcaption><strong>Figure 3.</strong> Detected correlation versus &rho;<sub>train</sub> (dashed) for the StyleGAN family and CDPM.</figcaption>
+          </figure>
+        <figure class="figure">
+            <div class="figure__frame"><img src="static/images/bias_projectedgan_family.png" width="1600" height="358" loading="lazy" alt="Detected versus training correlation for ProjectedGAN, Diffusion-ProjectedGAN and CDPM on the three datasets"></div>
+            <figcaption><strong>Figure 4.</strong> Detected correlation versus &rho;<sub>train</sub> (dashed) for the ProjectedGAN family and CDPM.</figcaption>
+          </figure>
+          <figure class="figure">
+            <div class="figure__frame"><img src="static/images/fid_stylegan_family.png" width="1600" height="323" loading="lazy" alt="FID on bias-aligned and bias-conflicting samples for the StyleGAN family"></div>
+            <figcaption><strong>Figure 5.</strong> FID on bias-aligned and bias-conflicting samples, StyleGAN family.</figcaption>
+          </figure>
+          <figure class="figure">
+            <div class="figure__frame"><img src="static/images/fid_projectedgan_family.png" width="1600" height="323" loading="lazy" alt="FID on bias-aligned and bias-conflicting samples for the ProjectedGAN family"></div>
+            <figcaption><strong>Figure 6.</strong> FID on bias-aligned and bias-conflicting samples, ProjectedGAN family.</figcaption>
+          </figure>
       </div>
     </section>
 
@@ -210,15 +309,16 @@
         <div class="media-grid">
           <div class="media-card" id="video">
             <h3>Video</h3>
-            <!-- <video controls playsinline preload="metadata" poster="static/images/video_poster.jpg"><source src="static/videos/video.mp4" type="video/mp4"></video>
-                 Keep videos under 25 MB: H.264 720p, CRF 28, -movflags +faststart. -->
+            <!-- When the video is ready, either self-host it (under 25 MB: H.264 720p, CRF 28, -movflags +faststart):
+                 <video controls playsinline preload="metadata" poster="static/images/poster_preview.jpg"><source src="static/videos/video.mp4" type="video/mp4"></video>
+                 or link to YouTube (youtube.com is in tools/allowed-domains.txt; embeds are blocked by the page's security policy):
+                 <a class="button button--primary" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> -->
             <div class="placeholder"><span>Coming soon</span></div>
           </div>
           <div class="media-card" id="poster">
             <h3>Poster</h3>
-            <!-- <a class="preview" href="static/pdfs/poster.pdf"><img src="static/images/poster_preview.jpg" width="900" height="1270" loading="lazy" alt="Poster preview"></a>
-                 <p>PDF, opens in the browser.</p> -->
-            <a class="preview" href="#poster"><img src="static/images/poster_preview.svg" width="900" height="1270" loading="lazy" alt="Poster preview placeholder"></a>
+            <a class="preview" href="static/pdfs/poster.pdf"><img src="static/images/poster_preview.jpg" width="1200" height="600" loading="lazy" alt="Poster preview"></a>
+            <p>PDF, opens in the browser.</p>
           </div>
         </div>
       </div>
@@ -229,8 +329,16 @@
         <h2 class="section__title">Frequently asked questions</h2>
         <div class="faq">
           <details>
-            <summary>What is ACRONYM?</summary>
-            <div><p>Same text as the visible answer.</p></div>
+            <summary>What is the standardized bias audit?</summary>
+            <div><p>A protocol that imposes the training correlation by construction with class-balanced resampling and labels every generated image with the same frozen zero-shot oracle (SigLIP2), corrected with the Rogan-Gladen estimator. Any change in the measured correlation is then due to the generator.</p></div>
+          </details>
+          <details>
+            <summary>Why are existing bias audits hard to compare?</summary>
+            <div><p>Published audits assume different reference correlations and label generated samples with different annotators, often classifiers trained on the same biased data. A reported amplification therefore mixes the behaviour of the model with the choices of the audit.</p></div>
+          </details>
+          <details>
+            <summary>Do Diffusion-GAN hybrids amplify bias?</summary>
+            <div><p>In our case study, the class-conditional Diffusion Model amplifies bias on every dataset, up to 12.7 percentage points on Waterbirds. GANs reproduce or attenuate the bias, and Diffusion-GAN hybrids sit in between, depending on the discriminator backbone.</p></div>
           </details>
         </div>
       </div>
@@ -241,11 +349,11 @@
         <h2 class="section__title">Citation</h2>
         <div class="cite">
           <button class="button cite__copy" type="button" data-copy="bibtex"><svg class="icon" aria-hidden="true"><use href="static/malga/img/icons.svg#i-copy"/></svg><span data-label>Copy</span></button>
-          <pre><code id="bibtex">@inproceedings{author2027acronym,
-  title     = {{ACRONYM}: Paper title},
-  author    = {Author, First and Author, Second},
-  booktitle = {Full proceedings title},
-  year      = {YEAR}
+          <pre><code id="bibtex">@inproceedings{perasso2027beyond,
+  title     = {Beyond the Generative Trilemma: Bias Amplification in Diffusion-{GAN} Hybrids},
+  author    = {Perasso, Bianca and Ciranni, Massimiliano and Tokas, Bhanu and Nair, Rahul and Kerner, Hannah and Pastore, Vito Paolo},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2027}
 }</code></pre>
         </div>
       </div>
@@ -256,6 +364,10 @@
       <div class="wrap">
         <h2 class="section__title">Related work from our lab</h2>
         <ol class="related">
+          <li aria-current="page">
+            <span class="related__venue">WACV 2027</span>
+            <span class="related__title">Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids</span><span class="related__here">this page</span>
+          </li>
           <li>
             <span class="related__venue">WACV 2027</span>
             <a class="related__title" href="https://malga-vision.github.io/PACER-wacv27-AcademicPage/">PACER: Curriculum Self-Training with Spatial Uncertainty for Pseudo-Label Selection in Few-Shot Anatomical Landmark Detection</a>
@@ -308,8 +420,9 @@
         <div>
           <h2>This paper</h2>
           <ul>
+            <li><a href="https://github.com/Malga-Vision/Beyond-Generative-Trilemma" target="_blank" rel="noopener noreferrer">Code</a></li>
             <li><a href="#cite">How to cite</a></li>
-            <li><a href="https://github.com/Malga-Vision/malga-academic-page-template" target="_blank" rel="noopener noreferrer">Source of this page</a></li>
+            <li><a href="https://github.com/Malga-Vision/Beyond-Generative-Trilemma-AcademicPage" target="_blank" rel="noopener noreferrer">Source of this page</a></li>
           </ul>
         </div>
         <div>

@@ -1,11 +1,13 @@
-# ACRONYM: Paper title
+# Beyond the Generative Trilemma: Bias Amplification in Diffusion-GAN Hybrids
 
-> One-paragraph summary for language models: what the paper does, the main result, the venue.
+> The paper proposes a standardized bias audit for generative models: the training correlation is imposed by construction with class-balanced resampling, and every model is measured with one frozen zero-shot oracle (SigLIP2) corrected with the Rogan-Gladen estimator. Applied to GANs, Diffusion-GAN hybrids and a class-conditional Diffusion Model on Waterbirds, BFFHQ and Dogs & Cats, it shows that the Diffusion Model amplifies bias on every dataset (up to +12.7 percentage points), GANs reproduce or attenuate it, and hybrids sit in between. WACV 2027.
 
-- [Project page](https://malga-vision.github.io/malga-academic-page-template/)
-- [Code](https://github.com/Malga-Vision)
+- [Project page](https://malga-vision.github.io/Beyond-Generative-Trilemma-AcademicPage/)
+- [Code](https://github.com/Malga-Vision/Beyond-Generative-Trilemma)
 
 ## Key facts
 
-- Venue: VENUE YEAR
-- Authors: First Author, Second Author (MaLGa-DIBRIS, University of Genoa)
+- Venue: WACV 2027, Orlando, Florida, USA
+- Authors: Bianca Perasso, Massimiliano Ciranni, Vito Paolo Pastore (MaLGa-DIBRIS, University of Genoa); Bhanu Tokas, Rahul Nair, Hannah Kerner (Arizona State University)
+- Datasets: Waterbirds, BFFHQ, Dogs & Cats
+- Models: StyleGAN2-ADA, ProjectedGAN, Diffusion-StyleGAN2, Diffusion-ProjectedGAN, CDPM
